@@ -11,7 +11,7 @@ plugins:
   - jekyll-feed
 
 # Fill these in (leave blank to hide them from the Contact page)
-email: ""
+email: "mohamed.zulkifl2022@vitstudent.ac.in"
 linkedin: "https://www.linkedin.com/in/mohamed-zulkifl-ibn-idrees-a7a589307"
 
 exclude:
