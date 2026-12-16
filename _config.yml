@@ -12,7 +12,7 @@ plugins:
 
 # Fill these in (leave blank to hide them from the Contact page)
 email: ""
-linkedin: ""
+linkedin: "https://www.linkedin.com/in/mohamed-zulkifl-ibn-idrees-a7a589307"
 
 exclude:
   - README.md
