@@ -1,0 +1,20 @@
+---
+layout: default
+title: Legal Blog
+---
+<section class="hero">
+  <h1>{{ site.title }}</h1>
+  <p class="lede">Notes on corporate governance, competition, banking, company and securities law, written by a law student.</p>
+</section>
+
+<section class="list">
+  <h2>Latest writing</h2>
+  {% for post in site.posts limit:5 %}
+  <article class="item">
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
+    <p>{{ post.excerpt | strip_html | truncate: 200 }}</p>
+  </article>
+  {% endfor %}
+  <p><a href="{{ '/blog/' | relative_url }}">See all posts</a></p>
+</section>
