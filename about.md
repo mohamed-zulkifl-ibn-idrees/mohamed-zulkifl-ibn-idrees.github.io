@@ -6,10 +6,13 @@ permalink: /about/
 <h1 class="page-title">About</h1>
 <div class="prose" markdown="1">
 
-I am Mohamed Zulkifl Ibn Idrees, a fifth-year BBA LLB (Hons.) student at the Vellore Institute of Technology School of Law (VITSOL), Chennai.
+Hi,
+This is Mohamed Zulkifl, a final year at VITSOL. I created this blog for the sole purpose of providing insight and information through legal writing. 
 
-I intend to practise as a corporate law advocate, and I write about the areas I am working towards: corporate governance, competition law, banking law, company law, and capital markets and securities regulation. I am also preparing for the SQE.
+I work towards corporate advisory roles and would, in the future, publish content in line with my profession.
 
-This blog is where I work through cases, statutes and regulatory developments in plain language. Corrections and comments are welcome through the [contact page]({{ '/contact/' | relative_url }}).
+This blog is a personal gazette providing content covering my view and opinion on cases and contemporary issues by including the core concepts, legal principles and provisions. 
+
+I'm open to suggestions provided to me through the [contact page]({{ '/contact/' | relative_url }}).
 
 </div>
